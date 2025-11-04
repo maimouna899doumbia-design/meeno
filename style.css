@@ -1,0 +1,255 @@
+/*google*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Satisfy&display=swap');
+
+
+/* CSS HEX */
+:root{
+--black-bean: #431803ff;
+--buff: #EAB986ff;
+--black-bean-2: #321505ff;
+--lion: #C7915Aff;
+--buff-2: #DAA46Dff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+
+}
+
+#main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--lion);
+
+}
+
+.main-box{
+    background: var(--buff);
+    width: 80%;
+    min-height: 80vh;
+    background: linear-gradient(to right bottom,
+     rgba(255,255,255,0.5),
+    rgba(255,255,255,0.1)
+    );
+    -webkit-animation-filter: blur(10px) ;
+    border-radius: 1rem;
+    z-index: 4;
+    position: relative;
+    border-radius: 1rem;
+    backdrop-filter: blur(10px);
+    
+
+}
+
+.circle1, 
+.circle2 {
+     background: white;
+     height: 15rem;
+     width: 15rem;
+     border-radius: 50%;
+     position: absolute;
+     background:  linear-gradient(to right bottom,
+     rgba(255,255,255, 0.7),
+    rgba(255,255,255, 0.4)
+    );
+    z-index: 2;
+  
+}
+.circle1{
+    top: 4%;
+    right: 2%;
+}
+
+.circle2{
+    bottom: 4%;
+    left: 2%;
+}
+.main-box nav{
+    padding: 50px;
+    
+}
+
+.main-box nav ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.logo{
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.logo span{
+    color: #7BA05B;
+}
+.bx{
+    font-size: 1.6rem;
+    color: #fff;
+    padding: 6px 6px;
+border-radius: 0.5rem;
+background: #000000;
+cursor: pointer;
+}
+
+.main-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+padding: 0 50px;
+}
+
+.main-text{
+    max-width: 500px;
+
+}
+.main-text h1{
+    font-size: 2.5rem;
+}
+
+.main-text p{
+    font-size: 1rem;
+    font-weight: 100px;
+    margin: 18px 0 40px;
+    color: #000000;
+}
+
+.btn1, .btn2{
+    padding: 10px 20px;
+    background: black;
+    font-weight: 100;
+    border-radius: 2rem;
+    cursor: pointer;
+
+}
+.btn1{
+    background: black;
+    color: #fff;
+}
+
+.btn2{
+    background: #fff;
+    color: black;
+    margin-left: 1rem;
+}
+
+.btn2:hover{
+    background: black;
+    color: #fff;
+    transition: 0.5s ease;
+}
+
+.main-text::after{
+    content: '';
+    width: 5px;
+    height: 20%;
+    background: black;
+    position: absolute;
+    left: 2.4rem;
+    top: 10rem;
+}
+
+.main-img{
+    width: 350px;
+    height: 350px;
+
+}
+
+.main-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 12px 5px;
+    object-fit: contain;
+    object-position: center;
+    z-index: 5
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
